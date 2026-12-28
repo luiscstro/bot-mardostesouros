@@ -670,9 +670,9 @@ def get_msg_content(rank, nome):
 ⚠️ Cada tripulação pode comprar no máximo **1 Akuma no Mi por semana** pelo Mercado Clandestino. Compras aleatórias e anunciadas compartilham esse limite."""
 
 frases = [
-    "🦩 Fuffuffuffu... O Mercado Negro tem novidades! [Confira no salão principal](https://discord.com/channels/1220345032079572993/1294114646067904593)",
-    "🦩 Fuffuffuffu... Remessa nova chegando no Submundo! [Confira no salão principal](https://discord.com/channels/1220345032079572993/1294114646067904593)",
-    "🦩 Fuffuffuffu... O jogo mudou! Confiram as frutas! [Confira no salão principal](https://discord.com/channels/1220345032079572993/1294114646067904593)"
+    "🦩 Fuffuffuffu... O Mercado Negro tem novidades! [Confira no salão principal](https://discord.com/channels/1220345032079572993/1567688026333773944)",
+    "🦩 Fuffuffuffu... Remessa nova chegando no Submundo! [Confira no salão principal](https://discord.com/channels/1220345032079572993/1567688026333773944)",
+    "🦩 Fuffuffuffu... O jogo mudou! Confiram as frutas! [Confira no salão principal](https://discord.com/channels/1220345032079572993/1567688026333773944)"
 ]
 gifs = [
     "https://i.imgur.com/1mAZZnJ.gif",
